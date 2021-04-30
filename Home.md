@@ -12,7 +12,7 @@ csound-extended is written in C++. The build process automatically generates int
 
 ## What other computer music systems does csound-extended work with?
 
-csound-extended uses Csound for audio synthesis and processing. Csound-extended is most flexible when used from Python, and has facilities for working with athenaCL, musx, and blue.
+csound-extended uses Csound for audio synthesis and processing. Csound-extended is most flexible when used from Python, and has facilities for working with athenaCL, musx, and blue. To a limited extent csound-extended can be used with Common Lisp and thus work with Common Music 2, OpenMusic, and so on. Finally, csound-extended has an "external" facility for running arbitrary commands and piping stdout back into csound-extended Scores.
 
 ## What platforms does csound-extended run on?
 
